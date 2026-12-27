@@ -58,6 +58,15 @@ Every event is tested to end by itself, to clean up, and a mistake in one script
 (hold the gate, surround the intruder, recruit, send a war party, set a bounty, hold a feast) and follow the best one. `law.py` sends police after
 players who attack others, `curse.py` keeps one curse for the whole world, and `analytics.py` counts where players fall (`/api/stats`).
 
+`server/events/diplomacy.py`: an envoy can be won with honour, gold or fear. Each one likes another argument, looks at who is asking and remembers how
+the last campaign ended. After a yes an army gathers, follows the friend who called and storms Sunhold.
+
+## Sixty pictures a second
+
+The page measures itself and climbs a ladder of six qualities (`LADDER` in `web/scene.js`), from "fastest" to "cinema"; the choice is remembered per device.
+The town is merged into a few materials with vertex colours, things that never move are not recalculated, bodies of monsters are reused from a pool, far
+people move with fewer pictures, and all shaders and textures are prepared behind the loading picture.
+
 ## Next version
 
 Goal-planning monsters (GOAP), trade with prices by region, mounts, heat shimmer, lag compensation, a database for saves.
