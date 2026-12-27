@@ -67,6 +67,10 @@ The page measures itself and climbs a ladder of six qualities (`LADDER` in `web/
 The town is merged into a few materials with vertex colours, things that never move are not recalculated, bodies of monsters are reused from a pool, far
 people move with fewer pictures, and all shaders and textures are prepared behind the loading picture.
 
+`web/upscale.js` draws the world with fewer pixels and enlarges it with a bicubic filter and contrast-adaptive sharpening, like FSR on a console. The number of
+pixels follows a stopwatch inside the graphics chip, twice a second, so quality only drops when fewer pixels are not enough. Near things are drawn first,
+big surfaces are cut into squares, and far plants and people have simpler shapes.
+
 ## Next version
 
 Goal-planning monsters (GOAP), trade with prices by region, mounts, heat shimmer, lag compensation, a database for saves.
